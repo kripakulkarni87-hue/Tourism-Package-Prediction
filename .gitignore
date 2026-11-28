@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local MLflow tracking database and artifacts
+data/mlflow.db
+mlruns/
+
+# Generated processed datasets
+data/processed/
+
+# Environment and secret files
+.env
+*.env
+
+# Notebook checkpoints
+.ipynb_checkpoints/
