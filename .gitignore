@@ -3,11 +3,11 @@ __pycache__/
 *.py[cod]
 
 # Local MLflow tracking database and artifacts
-data/mlflow.db
+tourism_project/data/mlflow.db
 mlruns/
 
 # Generated processed datasets
-data/processed/
+tourism_project/data/processed/
 
 # Environment and secret files
 .env
